@@ -1,125 +1,72 @@
 {
-  "ts": "2026-12-23T01:08:45.412371Z",
+  "ts": "2026-12-23T07:23:08.422399Z",
   "rows": [
     {
-      "ts": "2026-12-23T01:08:45.412371Z",
+      "ts": "2026-12-23T07:23:08.422399Z",
       "venue": "kalshi",
       "product": "wti",
       "expiry": "2026-12-24",
-      "underlying_px": 84.33999633789062,
+      "underlying_px": 83.20999908447266,
       "quotes": [
         {
           "strike": 85.495,
           "lo_strike": 85.0,
           "hi_strike": 85.99,
-          "mid_iv": 0.11739537833401939,
-          "bid_px": 0.14,
-          "ask_px": 0.18000000000000005,
+          "mid_iv": 0.32529505031956163,
+          "bid_px": 0.08,
+          "ask_px": 0.10999999999999999,
           "last_px": 0.18,
           "market_id": "KXWTIW-26DEC2414-B85.50",
-          "raw_prob": 0.16000000000000003,
+          "raw_prob": 0.095,
           "volume": 16.0,
           "open_interest": 16.0,
-          "volume_24h_usd": 2.5600000000000005
+          "volume_24h_usd": 1.52
         },
         {
           "strike": 84.495,
           "lo_strike": 84.0,
           "hi_strike": 84.99,
-          "mid_iv": 0.32300307263292566,
-          "bid_px": 0.19,
-          "ask_px": 0.21999999999999997,
-          "last_px": 0.2,
+          "mid_iv": 0.16231582520891585,
+          "bid_px": 0.14,
+          "ask_px": 0.18000000000000005,
+          "last_px": 0.22,
           "market_id": "KXWTIW-26DEC2414-B84.50",
-          "raw_prob": 0.205,
-          "volume": 6.0,
-          "open_interest": 6.0,
-          "volume_24h_usd": 1.23
+          "raw_prob": 0.16000000000000003,
+          "volume": 16.72,
+          "open_interest": 16.72,
+          "volume_24h_usd": 2.6752000000000002
         },
         {
           "strike": 83.495,
           "lo_strike": 83.0,
           "hi_strike": 83.99,
-          "mid_iv": 0.06390234550759108,
-          "bid_px": 0.17,
-          "ask_px": 0.18000000000000005,
-          "last_px": 0.18,
+          "mid_iv": 0.32576418423270653,
+          "bid_px": 0.21,
+          "ask_px": 0.23,
+          "last_px": 0.2,
           "market_id": "KXWTIW-26DEC2414-B83.50",
-          "raw_prob": 0.175,
-          "volume": 11.9,
-          "open_interest": 11.9,
-          "volume_24h_usd": 2.0825
-        },
-        {
-          "strike": 82.495,
-          "lo_strike": 82.0,
-          "hi_strike": 82.99,
-          "mid_iv": 0.27385435500661875,
-          "bid_px": 0.12,
-          "ask_px": 0.14,
-          "last_px": 0.12,
-          "market_id": "KXWTIW-26DEC2414-B82.50",
-          "raw_prob": 0.13,
-          "volume": 1820.23,
-          "open_interest": 1700.0,
-          "volume_24h_usd": 236.2399
+          "raw_prob": 0.22,
+          "volume": 258.06,
+          "open_interest": 258.06,
+          "volume_24h_usd": 56.7732
         },
         {
           "strike": 81.495,
           "lo_strike": 81.0,
           "hi_strike": 81.99,
-          "mid_iv": 0.42316880803400353,
-          "bid_px": 0.08,
-          "ask_px": 0.08999999999999997,
-          "last_px": 0.18,
+          "mid_iv": 0.25600118875121836,
+          "bid_px": 0.12,
+          "ask_px": 0.15000000000000002,
+          "last_px": 0.06,
           "market_id": "KXWTIW-26DEC2414-B81.50",
-          "raw_prob": 0.08499999999999998,
-          "volume": 621.49,
-          "open_interest": 621.49,
-          "volume_24h_usd": 25.010399999999994
-        },
-        {
-          "strike": 80.495,
-          "lo_strike": 80.0,
-          "hi_strike": 80.99,
-          "mid_iv": 0.4642124269646575,
-          "bid_px": 0.05,
-          "ask_px": 0.06000000000000005,
-          "last_px": 0.1,
-          "market_id": "KXWTIW-26DEC2414-B80.50",
-          "raw_prob": 0.05500000000000003,
-          "volume": 352.97,
-          "open_interest": 305.69,
-          "volume_24h_usd": 10.935650000000006
+          "raw_prob": 0.135,
+          "volume": 753.62,
+          "open_interest": 489.37,
+          "volume_24h_usd": 24.925050000000002
         }
       ],
-      "total_volume_24h_usd": 278.05845,
+      "total_volume_24h_usd": 85.89345,
       "data_age_sec": 0
-    },
-    {
-      "ts": "2026-12-23T01:08:45.412371Z",
-      "venue": "ovx",
-      "product": "wti",
-      "expiry": "2027-01-22",
-      "underlying_px": 84.33999633789062,
-      "quotes": [
-        {
-          "strike": 84.33999633789062,
-          "lo_strike": null,
-          "hi_strike": null,
-          "mid_iv": 0.39740001678466796,
-          "bid_px": null,
-          "ask_px": null,
-          "last_px": 39.7400016784668,
-          "market_id": "^OVX",
-          "raw_prob": null,
-          "volume": null,
-          "open_interest": null,
-          "volume_24h_usd": null
-        }
-      ],
-      "total_volume_24h_usd": null,
-      "data_age_sec": 72525
     }
   ]
 }
