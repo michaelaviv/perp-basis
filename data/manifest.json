@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T15:06:25.967366Z",
+  "updated": "2026-12-24T16:36:53.882417Z",
   "dates": [
     "2026-04-30",
     "2026-05-01",
@@ -215,7 +215,8 @@
   "intraday_date": "2026-12-24",
   "intraday_files": [
     "snapshots/2026/12/24/023015.parquet",
-    "snapshots/2026/12/24/091445.parquet"
+    "snapshots/2026/12/24/091445.parquet",
+    "snapshots/2026/12/24/163648.parquet"
   ],
   "options_dates": [
     "2026-05-03",
