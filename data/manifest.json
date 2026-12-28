@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T23:21:36.255429Z",
+  "updated": "2026-12-28T01:22:12.499031Z",
   "dates": [
     "2026-04-30",
     "2026-05-01",
@@ -215,14 +215,8 @@
     "2026-12-26"
   ],
   "count": 212,
-  "intraday_date": "2026-12-27",
-  "intraday_files": [
-    "snapshots/2026/12/27/015117.parquet",
-    "snapshots/2026/12/27/075714.parquet",
-    "snapshots/2026/12/27/151304.parquet",
-    "snapshots/2026/12/27/195055.parquet",
-    "snapshots/2026/12/27/232135.parquet"
-  ],
+  "intraday_date": "2026-12-28",
+  "intraday_files": [],
   "options_dates": [
     "2026-05-03",
     "2026-05-04",
@@ -436,9 +430,6 @@
   ],
   "options_count": 209,
   "options_intraday_files": [
-    "options_snapshots/2026/12/27/022131.parquet",
-    "options_snapshots/2026/12/27/092603.parquet",
-    "options_snapshots/2026/12/27/163740.parquet",
-    "options_snapshots/2026/12/27/210103.parquet"
+    "options_snapshots/2026/12/28/012211.parquet"
   ]
 }
