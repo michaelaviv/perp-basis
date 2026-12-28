@@ -1,43 +1,57 @@
 {
-  "ts": "2026-12-28T01:22:11.260798Z",
+  "ts": "2026-12-28T08:51:16.016420Z",
   "rows": [
     {
-      "ts": "2026-12-28T01:22:11.260798Z",
+      "ts": "2026-12-28T08:51:16.016420Z",
       "venue": "kalshi",
       "product": "wti",
       "expiry": "2026-12-31",
-      "underlying_px": 79.91000366210938,
+      "underlying_px": 80.98999786376953,
       "quotes": [
+        {
+          "strike": 82.495,
+          "lo_strike": 82.0,
+          "hi_strike": 82.99,
+          "mid_iv": 0.12475572248923505,
+          "bid_px": 0.11,
+          "ask_px": 0.15000000000000002,
+          "last_px": 0.0,
+          "market_id": "KXWTIW-26DEC3114-B82.50",
+          "raw_prob": 0.13,
+          "volume": 0.0,
+          "open_interest": 0.0,
+          "volume_24h_usd": 0.0
+        },
         {
           "strike": 81.495,
           "lo_strike": 81.0,
           "hi_strike": 81.99,
-          "mid_iv": 0.14207161698939227,
-          "bid_px": 0.12,
-          "ask_px": 0.15000000000000002,
-          "last_px": 0.16,
+          "mid_iv": 0.33508172203548353,
+          "bid_px": 0.13,
+          "ask_px": 0.16000000000000003,
+          "last_px": 0.17,
           "market_id": "KXWTIW-26DEC3114-B81.50",
-          "raw_prob": 0.135,
-          "volume": 66.91,
-          "open_interest": 66.91,
-          "volume_24h_usd": 9.03285
+          "raw_prob": 0.14500000000000002,
+          "volume": 618.91,
+          "open_interest": 618.91,
+          "volume_24h_usd": 89.45195000000001
         },
         {
-          "strike": 79.495,
-          "lo_strike": 79.0,
-          "hi_strike": 79.99,
-          "mid_iv": 0.34516628977878644,
-          "bid_px": 0.12,
-          "ask_px": 0.16000000000000003,
+          "strike": 80.495,
+          "lo_strike": 80.0,
+          "hi_strike": 80.99,
+          "mid_iv": 0.29816212555368726,
+          "bid_px": 0.16,
+          "ask_px": 0.17000000000000004,
           "last_px": 0.16,
-          "market_id": "KXWTIW-26DEC3114-B79.50",
-          "raw_prob": 0.14,
-          "volume": 534.0,
-          "open_interest": 534.0,
-          "volume_24h_usd": 0.0
+          "market_id": "KXWTIW-26DEC3114-B80.50",
+          "raw_prob": 0.165,
+          "volume": 791.93,
+          "open_interest": 610.29,
+          "volume_24h_usd": 115.19805
         }
       ],
-      "total_volume_24h_usd": 9.03285,
+      "total_volume_24h_usd": 204.65,
       "data_age_sec": 0
     }
   ]
