@@ -1,21 +1,21 @@
 {
-  "ts": "2026-12-30T20:18:48.064166Z",
+  "ts": "2026-12-31T01:09:34.116790Z",
   "rows": [
     {
-      "ts": "2026-12-30T20:18:48.064166Z",
+      "ts": "2026-12-31T01:09:34.116790Z",
       "venue": "ovx",
       "product": "wti",
-      "expiry": "2027-01-29",
+      "expiry": "2027-01-30",
       "underlying_px": null,
       "quotes": [
         {
           "strike": 0.0,
           "lo_strike": null,
           "hi_strike": null,
-          "mid_iv": 0.3938999938964844,
+          "mid_iv": 0.39849998474121096,
           "bid_px": null,
           "ask_px": null,
-          "last_px": 39.38999938964844,
+          "last_px": 39.849998474121094,
           "market_id": "^OVX",
           "raw_prob": null,
           "volume": null,
@@ -24,7 +24,7 @@
         }
       ],
       "total_volume_24h_usd": null,
-      "data_age_sec": 55128
+      "data_age_sec": 72574
     }
   ]
 }
